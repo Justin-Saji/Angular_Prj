@@ -1,0 +1,113 @@
+<div class="container my-5">
+
+    <div class="row align-items-center g-5">
+
+        <!-- Product Image -->
+
+        <div class="col-lg-6">
+
+            <div class="image-card">
+
+                <img
+                    [src]="singleproduct.thumbnail"
+                    class="img-fluid"
+                    alt="{{singleproduct.title}}">
+
+            </div>
+
+        </div>
+
+        <!-- Product Details -->
+
+        <div class="col-lg-6">
+
+            <div class="product-details">
+
+                <span class="badge bg-primary mb-3">
+
+                    {{singleproduct.category}}
+
+                </span>
+
+                <h1>
+
+                    {{singleproduct.title}}
+
+                </h1>
+
+                <div class="rating">
+
+                    ⭐ {{singleproduct.rating}} / 5
+
+                </div>
+
+                <h2 class="price">
+
+                    ₹{{singleproduct.price}}
+
+                </h2>
+
+                <p class="description">
+
+                    {{singleproduct.description}}
+
+                </p>
+
+                <div class="product-info">
+
+                    <p>
+
+                        <strong>Brand :</strong>
+
+                        {{singleproduct.brand}}
+
+                    </p>
+
+                    <p>
+
+                        <strong>Stock :</strong>
+
+                        {{singleproduct.stock}} Available
+
+                    </p>
+
+                    <p>
+
+                        <strong>Warranty :</strong>
+
+                        1 Year Official Warranty
+
+                    </p>
+
+                    <p>
+
+                        <strong>Delivery :</strong>
+
+                        Free Delivery Across India
+
+                    </p>
+
+                </div>
+
+                <div class="buttons">
+
+                    <button class="btn cart-btn">
+
+                        🛒 Add to Cart
+
+                    </button>
+
+                    <button class="btn buy-btn">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

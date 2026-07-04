@@ -1,0 +1,84 @@
+<div class="product-card">
+
+    <!-- Product Badge -->
+    <span class="badge bg-danger discount-badge">
+        {{productdata.discountPercentage}}% OFF
+    </span>
+
+    <!-- Product Image -->
+    <div class="product-image">
+
+        <img
+            [src]="productdata.thumbnail"
+            [alt]="productdata.title">
+
+    </div>
+
+    <!-- Card Body -->
+    <div class="product-info">
+
+        <!-- Brand -->
+        <span class="brand">
+
+            {{productdata.brand}}
+
+        </span>
+
+        <!-- Product Name -->
+        <h4>
+
+            {{productdata.title}}
+
+        </h4>
+
+        <!-- Description -->
+        <p>
+
+            {{productdata.description}}
+
+        </p>
+
+        <!-- Rating -->
+        <div class="rating">
+
+            ⭐ {{productdata.rating}}
+
+            <span class="stock">
+
+                • {{productdata.stock}} Left
+
+            </span>
+
+        </div>
+
+        <!-- Price -->
+        <div class="price-box">
+
+            <span class="new-price">
+
+                ₹{{productdata.price}}
+
+            </span>
+
+            <span class="old-price">
+
+                ₹{{productdata.price + 500}}
+
+            </span>
+
+        </div>
+
+        <!-- Button -->
+        <a [routerLink]="['/product-page',productdata.id]">
+
+            <button class="details-btn">
+
+                View Details
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
